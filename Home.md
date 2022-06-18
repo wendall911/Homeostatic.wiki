@@ -1,3 +1,6 @@
+# Homeostatic
+![hud](https://user-images.githubusercontent.com/44465/174450884-810d9e62-a2cb-458b-8417-658f5466104d.png)
+
 ## Armor Modifications
 
 Can be applied to any armor, vanilla or otherwise.
