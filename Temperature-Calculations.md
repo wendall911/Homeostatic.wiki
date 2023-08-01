@@ -63,7 +63,7 @@ Base water temperature is set to 55°F or 13°C.
     1. Increase calculation is 0.1 + ((1 - {Water Volume} * 0.35)
     1. Water temperature is {base water temperature} + (({Dry Temperature} - {Parity}) * {increase}
 1. If Dry Temperature is below Parity
-    1. Water temperature is the minimum of ({Parity} - {Dry Temperature}) * 0.5 **OR** 28.5°F/-2°C
+    1. Water temperature is the minimum of ({Parity} - {Dry Temperature}) * 0.5 ***OR*** 28.5°F/-2°C
 
 ## Body Temperature
 
