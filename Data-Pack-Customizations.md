@@ -79,3 +79,41 @@ Example (plains.json):
 ***Properties***
   * biome - biome id for target biome
   * category - [Biome Category](https://github.com/wendall911/Homeostatic/blob/a5222e8fb07b209df14fe19c911cd71717677cda/src/main/java/homeostatic/common/biome/BiomeCategory.java#L39)
+
+## Biome Type Data
+
+Customizations for mods should be added to a ***.json*** file in ***~/data/{mod_id}/environment/biome_type_data/*** and have the name ***{biome_type}.json*** [Example](https://github.com/wendall911/Homeostatic/blob/1.20.1/Common/src/generated/resources/data/homeostatic/environment/biome_type_data/plains.json)
+
+New biome types cannot be added. Only existing types will be read in. All others will be defined as [missing](https://github.com/wendall911/Homeostatic/blob/1.20.1/Common/src/generated/resources/data/homeostatic/environment/biome_type_data/missing.json)
+
+Example (plains.json):
+```
+{
+  "day_night_offset": 15.0,
+  "humidity": 60.0,
+  "is_frozen": false,
+  "season_variation": 40.0,
+  "temperature": 0.774
+}
+```
+
+***Properties***
+  day_night_offset - Double value that represents the temperature changes between night and day in number of Minecraft degrees. Internally is offset * Minecraft degree.  humidity - Double value that represents the humidity percentage. This is overridden and set to 20 when a specific biome of this type has precipitation set to SNOW.
+  is_frozen - Global value that offsets the entire biome temperature by 13 Minecraft degrees. (See NOTES below.)
+  season_variation - Double value that represents the temperature changes between early spring and latewinter in number of Minecraft degrees. Internally is variation * Minecraft degree.
+  temperature - Float that represents the biome temperature in Minecraft degrees. (See Notes below.)
+
+***Notes***
+Important values for biome type temperature calculation:
+  - Minecraft degree: 0.022289157
+  - Frozen offset: -0.31 Minecraft degrees
+  - Snow offset: -0.446 Minecraft degrees
+
+The temperature used internally in Homeostatic is in Minecraft degrees.
+
+  - Convert Minecraft degrees to Fahrenheit
+    - ({minecraft_degrees} / 0.5556) + 32
+  - Convert Minecraft degrees to Celcius
+    - (({minecraft_degrees} / 0.5556) + 32) - 25.27027027) / 44.86486486
+
+When messing with these values, set debugEnabled to true in the common config. It will display the biome type used for the specific biome and some other useful information.
