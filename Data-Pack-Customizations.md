@@ -98,10 +98,11 @@ Example (plains.json):
 ```
 
 ***Properties***
-  day_night_offset - Double value that represents the temperature changes between night and day in number of Minecraft degrees. Internally is offset * Minecraft degree.  humidity - Double value that represents the humidity percentage. This is overridden and set to 20 when a specific biome of this type has precipitation set to SNOW.
-  is_frozen - Global value that offsets the entire biome temperature by 13 Minecraft degrees. (See NOTES below.)
-  season_variation - Double value that represents the temperature changes between early spring and latewinter in number of Minecraft degrees. Internally is variation * Minecraft degree.
-  temperature - Float that represents the biome temperature in Minecraft degrees. (See Notes below.)
+  * day_night_offset - Double value that represents the temperature changes between night and day in number of Minecraft degrees. Internally is offset * Minecraft degree.
+  * humidity - Double value that represents the humidity percentage. This is overridden and set to 20 when a specific biome of this type has precipitation set to SNOW.
+  * is_frozen - Global value that offsets the entire biome temperature by 13 Minecraft degrees. (See NOTES below.)
+  * season_variation - Double value that represents the temperature changes between early spring and latewinter in number of Minecraft degrees. Internally is variation * Minecraft degree.
+  * temperature - Float that represents the biome temperature in Minecraft degrees. (See Notes below.)
 
 ***Notes***
 Important values for biome type temperature calculation:
