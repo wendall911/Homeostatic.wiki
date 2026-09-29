@@ -66,7 +66,7 @@ Example (blast_furnace.json):
 
 ## Biome Category
 
-Customizations for mods should be added to a ***.json*** file in ***~/data/{mod_id}/environment/biome_category/*** and have the name ***{biome_id}.json*** [Example](https://github.com/wendall911/Homeostatic/blob/1.20.1/src/generated/resources/data/minecraft/environment/biome_category/plains.json)
+Customizations for mods should be added to a ***.json*** file in ***~/data/{mod_id}/environment/biome_category/*** and have the name ***{biome_id}.json*** [Example](https://github.com/wendall911/ClimateSettings/blob/26.3/Common/src/generated/resources/data/minecraft/environment/biome_category/plains.json)
 
 Example (plains.json):
 ```
@@ -78,13 +78,13 @@ Example (plains.json):
 
 ***Properties***
   * biome - biome id for target biome
-  * category - [Biome Category](https://github.com/wendall911/Homeostatic/blob/a5222e8fb07b209df14fe19c911cd71717677cda/src/main/java/homeostatic/common/biome/BiomeCategory.java#L39)
+  * category - [Biome Category](https://github.com/wendall911/ClimateSettings/blob/26.3/Common/src/main/java/climatesettings/common/biome/BiomeCategory.java#L48)
 
 ## Biome Type Data
 
-Customizations for mods should be added to a ***.json*** file in ***~/data/{mod_id}/environment/biome_type_data/*** and have the name ***{biome_type}.json*** [Example](https://github.com/wendall911/Homeostatic/blob/1.20.1/Common/src/generated/resources/data/homeostatic/environment/biome_type_data/plains.json)
+Customizations for mods should be added to a ***.json*** file in ***~/data/{mod_id}/environment/biome_type_data/*** and have the name ***{biome_type}.json*** [Example](https://github.com/wendall911/ClimateSettings/blob/26.3/Common/src/generated/resources/data/climatesettings/environment/biome_type_data/plains.json)
 
-New biome types cannot be added. Only existing types will be read in. All others will be defined as [missing](https://github.com/wendall911/Homeostatic/blob/1.20.1/Common/src/generated/resources/data/homeostatic/environment/biome_type_data/missing.json)
+New biome types cannot be added. Only existing types will be read in. All others will be defined as [missing](https://github.com/wendall911/ClimateSettings/blob/26.3/Common/src/generated/resources/data/climatesettings/environment/biome_type_data/missing.json)
 
 Example (plains.json):
 ```
@@ -92,6 +92,7 @@ Example (plains.json):
   "day_night_offset": 15.0,
   "humidity": 60.0,
   "is_frozen": false,
+  "location": "climatesettings:plains",
   "season_variation": 40.0,
   "temperature": 0.774
 }
